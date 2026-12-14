@@ -12,3 +12,6 @@
 6. Review / Merge
 
 通过实际操作熟悉 GitHub 协作流程。
+
+这是permeate3210的练习记录，刚刚体验了fork和clone
+
